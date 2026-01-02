@@ -2,7 +2,7 @@ import sys
 from src.store.memory import TodoStore
 from src.core.services import TodoService
 from src.cli.commands import CLICommands
-
+#.
 def main():
     store = TodoStore()
     service = TodoService(store)
@@ -53,3 +53,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
+# Project refactored and ready for merge
