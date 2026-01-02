@@ -1,0 +1,17 @@
+# Python ignores
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+
+# OS/IDE ignores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Gemini-specific ignores
+.gemini/
+history/

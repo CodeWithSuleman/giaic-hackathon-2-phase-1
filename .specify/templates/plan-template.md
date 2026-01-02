@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Simplicity first**: Does the design start with the simplest possible solution?
+- [ ] **Incremental evolution**: Can this feature be broken down into smaller, clean phases?
+- [ ] **Clear separation of concerns**: Is there a clear boundary between logic, storage, and UI?
+- [ ] **Production-minded design**: Does the design consider future operational needs?
+- [ ] **Spec-driven development**: Is every component traceable to a specification?
 
 ## Project Structure
 

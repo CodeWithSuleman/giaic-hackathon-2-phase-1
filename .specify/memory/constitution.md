@@ -1,55 +1,86 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+
+- Version change: 0.0.0 -> 1.0.0
+- List of modified principles:
+  - [PRINCIPLE_1_NAME] -> Simplicity first
+  - [PRINCIPLE_2_NAME] -> Incremental evolution
+  - [PRINCIPLE_3_NAME] -> Clear separation of concerns across phases
+  - [PRINCIPLE_4_NAME] -> Production-minded design
+  - [PRINCIPLE_5_NAME] -> Spec-driven development
+- Added sections:
+  - Key Standards
+  - Phase Definitions
+  - Constraints & Success Criteria
+- Removed sections:
+  - [PRINCIPLE_6_NAME]
+- Templates requiring updates:
+  - ✅ .specify/templates/plan-template.md
+  - ✅ .specify/templates/spec-template.md (No changes needed)
+  - ✅ .specify/templates/tasks-template.md (No changes needed)
+- Follow-up TODOs: None
+-->
+# Multi-Phase Todo Application (Console → Web → AI → Cloud) Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simplicity first
+Start with an in-memory, console-based Python application.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Incremental evolution
+Each phase builds cleanly on the previous one.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clear separation of concerns across phases
+Logic, storage, interface, and AI are separated.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Production-minded design
+Even in early prototypes, design for production.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Spec-driven development
+Decisions are traceable and driven by specifications.
 
-### [PRINCIPLE_6_NAME]
+## Key Standards & Phase Definitions
 
+### Key Standards
+- Phase I must run fully in-memory (no files, no database).
+- Console UI must be deterministic, readable, and user-friendly.
+- Business logic must be framework-agnostic.
+- Each phase introduces only the minimum required new technologies.
+- Code must be readable, testable, and well-structured.
 
-[PRINCIPLE__DESCRIPTION]
+### Phase Definitions
+- **Phase I: In-Memory Python Console Todo App**
+  - **Technologies**: Python, Claude Code, Spec-Kit Plus
+  - **Focus**: Core todo logic, CRUD operations, clean console UX
+- **Phase II: Full-Stack Web Application**
+  - **Technologies**: Next.js, FastAPI, SQLModel, Neon DB
+  - **Focus**: Persistence, API design, frontend-backend integration
+- **Phase III: AI-Powered Todo Chatbot**
+  - **Technologies**: OpenAI ChatKit, Agents SDK, Official MCP SDK
+  - **Focus**: Natural language task management, agent reasoning
+- **Phase IV: Local Kubernetes Deployment**
+  - **Technologies**: Docker, Minikube, Helm, kubectl-ai, kagent
+  - **Focus**: Containerization, orchestration, local DevOps workflow
+- **Phase V: Advanced Cloud Deployment**
+  - **Technologies**: Kafka, Dapr, DigitalOcean DOKS
+  - **Focus**: Scalability, event-driven architecture, cloud readiness
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Constraints & Success Criteria
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Constraints
+- Phase I must not use external storage, databases, or web frameworks.
+- No premature optimization or overengineering in early phases.
+- Each phase must be independently runnable and testable.
+- Backward compatibility of core todo logic across phases.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Success Criteria
+- Phase I provides reliable in-memory CRUD operations via console.
+- Each phase cleanly extends functionality without breaking prior behavior.
+- Architecture decisions are documented and justified.
+- Project demonstrates clear progression from prototype to production-grade system.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+<!-- Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+All pull requests and reviews must verify compliance with this constitution. Complexity must be justified.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-01 | **Last Amended**: 2026-01-01
